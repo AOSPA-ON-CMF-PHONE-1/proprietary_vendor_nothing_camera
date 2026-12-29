@@ -1,0 +1,3 @@
+libanc_objdetection.so 64
+libanc_objdetection_impl.so 64
+vendor.mediatek.hardware.camera.isphal-V1-ndk.so 64

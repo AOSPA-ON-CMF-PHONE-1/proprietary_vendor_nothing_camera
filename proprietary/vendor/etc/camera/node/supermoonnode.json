@@ -1,0 +1,34 @@
+{
+    "Node":
+    {
+        "NodeName": "SupermoonNode",
+        "NodeInstance":0,
+        "NodeId": 15,
+        "NodeProperties": [
+        {
+            // NodePropertyCustomLib(1)
+            "Id": 1,
+            "Value": "com.nothing.node.supermoon.so"
+        }
+        ]
+    },
+
+    "Ports":
+    {
+        "InputPort": [
+        {
+            "PortName": "InputPort0",
+            "PortId"  : 0,
+            "Format"  : "YUV420NV21"
+        }
+        ],
+
+        "OutputPort": [
+        {
+            "PortName": "OutputPort0",
+            "PortId"  : 0,
+            "Format"  : "YUV420NV21"
+        }
+        ]
+    }
+}

@@ -1,0 +1,72 @@
+//
+// Copyright (C) 2026 Paranoid Android
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+}
+
+android_app_import {
+    name: "NtCamera",
+    owner: "nothing",
+    apk: "proprietary/system/priv-app/NtCamera/NtCamera.apk",
+    certificate: "platform",
+    privileged: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    overrides: [
+        "Aperture",
+        "Camera2",
+        "GCamGOPrebuilt",
+        "GoogleCamera",
+        "ParanoidCamera",
+        "Snap",
+    ],
+    required: [
+        "privapp-permissions-ntcamera.xml",
+        "ntcamera-hiddenapi.xml",
+        "public.libraries-ntcam.txt",
+        "ntcam_noto_sans_cjk_symlink",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-ntcamera.xml",
+    src: "configs/privapp-permissions-ntcamera.xml",
+    sub_dir: "permissions",
+}
+
+prebuilt_etc {
+    name: "ntcamera-hiddenapi.xml",
+    src: "configs/ntcamera-hiddenapi.xml",
+    sub_dir: "sysconfig",
+}
+
+prebuilt_etc {
+    name: "public.libraries-ntcam.txt",
+    src: "configs/public.libraries-ntcam.txt",
+    soc_specific: true,
+}
+
+prebuilt_etc {
+    name: "vendor.noth.hardware.camera-service.rc",
+    src: "init/vendor.noth.hardware.camera-service.rc",
+    sub_dir: "init",
+    soc_specific: true,
+}
+
+prebuilt_etc {
+    name: "vendor.noth.hardware.camera-service.xml",
+    src: "vintf/vendor.noth.hardware.camera-service.xml",
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+install_symlink {
+    name: "ntcam_noto_sans_cjk_symlink",
+    soc_specific: true,
+    installed_location: "etc/camera/SansCJKfont/NotoSansCJK.ttc",
+    symlink_target: "/system/fonts/NotoSansCJK-Regular.ttc",
+}

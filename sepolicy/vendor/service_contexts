@@ -1,0 +1,4 @@
+# SPDX-FileCopyrightText: 2026 Paranoid Android
+# SPDX-License-Identifier: Apache-2.0
+
+vendor.noth.hardware.camera.INtCamService/default    u:object_r:hal_ntcam_service:s0

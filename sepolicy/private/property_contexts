@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Paranoid Android
+# SPDX-License-Identifier: Apache-2.0
+
+com.nothing.camera.     u:object_r:ntcam_prop:s0
+ntcam.cfg.              u:object_r:ntcam_prop:s0

@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Paranoid Android
+# SPDX-License-Identifier: Apache-2.0
+
+allow cameraserver hal_ntcam_service:service_manager find;
+get_prop(cameraserver, ntcam_prop)
