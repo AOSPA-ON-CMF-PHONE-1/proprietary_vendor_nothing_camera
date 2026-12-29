@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 Paranoid Android
+# SPDX-License-Identifier: Apache-2.0
+
+allow { platform_app platform_app_36 } hal_ntcam_service:service_manager find;
+allow { platform_app platform_app_36 } mtk_hal_isphal_service:service_manager find;
+binder_call({ platform_app platform_app_36 }, mtk_hal_camera)
+r_dir_file({ platform_app platform_app_36 }, vendor_configs_file)
+
+# MediaTek camera HAL / APU client parity for Android 17 platform_app_36 (targetSdk <= 36)
+hal_client_domain(platform_app_36, hal_mtk_bgs)
+hal_client_domain(platform_app_36, hal_allocator)
+allow platform_app_36 { mdla_device vpu_device }:chr_file rw_file_perms;

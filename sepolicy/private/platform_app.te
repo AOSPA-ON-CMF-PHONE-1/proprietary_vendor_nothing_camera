@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Paranoid Android
+# SPDX-License-Identifier: Apache-2.0
+
+get_prop(platform_app_all, ntcam_prop)
+get_prop(priv_app, ntcam_prop)

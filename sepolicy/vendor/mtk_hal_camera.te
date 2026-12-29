@@ -3,5 +3,8 @@
 
 add_service(mtk_hal_camera, hal_ntcam_service)
 allow mtk_hal_camera hal_ntcam_service:service_manager find;
+allow mtk_hal_camera fwk_camera_service:service_manager find;
 binder_call(mtk_hal_camera, priv_app)
+binder_call(mtk_hal_camera, platform_app)
+binder_call(mtk_hal_camera, platform_app_36)
 get_prop(mtk_hal_camera, ntcam_prop)
